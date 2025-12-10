@@ -1,10 +1,17 @@
-package br.com.infnet.refactored.domain;
+package br.com.infnet.refactored.service.promocao;
 
-public class Promocoes {
+import br.com.infnet.refactored.domain.Entrega;
+
+public class PromocaoAltoPeso implements RegraDePromocao {
     private static final int PESO_MINIMO_FRETE_PROMOCIONAL = 10;
 
-    public static double aplicarFretePromocional(double peso) {
-        if(peso > PESO_MINIMO_FRETE_PROMOCIONAL) return peso -1;
-        return peso;
+    @Override
+    public boolean aplicavel(Entrega entrega) {
+        return entrega.getPeso() > PESO_MINIMO_FRETE_PROMOCIONAL;
+    }
+
+    @Override
+    public double aplicar(Entrega entrega) {
+        return entrega.getPeso() - 1;
     }
 }

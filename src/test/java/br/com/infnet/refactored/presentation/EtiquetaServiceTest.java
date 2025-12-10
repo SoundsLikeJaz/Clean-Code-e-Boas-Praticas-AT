@@ -1,7 +1,6 @@
-package br.com.infnet.presentation;
+package br.com.infnet.refactored.presentation;
 
 import br.com.infnet.refactored.domain.Entrega;
-import br.com.infnet.refactored.presentation.EtiquetaService;
 import br.com.infnet.refactored.service.frete.FretePadrao;
 import br.com.infnet.refactored.service.promocao.PromocaoService;
 import org.junit.jupiter.api.Test;

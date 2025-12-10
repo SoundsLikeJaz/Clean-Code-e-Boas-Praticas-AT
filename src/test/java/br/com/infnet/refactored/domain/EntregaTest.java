@@ -1,6 +1,5 @@
-package br.com.infnet.domain;
+package br.com.infnet.refactored.domain;
 
-import br.com.infnet.refactored.domain.Entrega;
 import br.com.infnet.refactored.service.frete.FretePadrao;
 import org.junit.jupiter.api.Test;
 
